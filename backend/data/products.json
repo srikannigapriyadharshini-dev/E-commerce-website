@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Apple iPhone 15 (128GB, Black)",
+    "price": "79999",
+    "description": "Apple iPhone 15 with A16 Bionic chip and 48MP camera.",
+    "ratings": "4.8",
+    "images": [
+      {
+        "image": "1.jpg"
+      }
+    ],
+    "category": "Electronics",
+    "seller": "Apple Store",
+    "stock": "50",
+    "numOfReviews": "1250",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "name": "Samsung Galaxy S25",
+    "price": "74999",
+    "description": "Samsung flagship smartphone with AMOLED display and Snapdragon processor.",
+    "ratings": "4.7",
+    "images": [
+      {
+        "image": "2.jpg"
+      }
+    ],
+    "category": "Electronics",
+    "seller": "Samsung Store",
+    "stock": "35",
+    "numOfReviews": "980",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "name": "boAt Rockerz 550 Headphones",
+    "price": "2499",
+    "description": "Wireless over-ear headphones with 50 hours battery backup.",
+    "ratings": "4.5",
+    "images": [
+      {
+        "image": "3.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "boAt Lifestyle",
+    "stock": "120",
+    "numOfReviews": "650",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "name": "Nike Air Max Shoes",
+    "price": "6999",
+    "description": "Comfortable running shoes with Air Max cushioning.",
+    "ratings": "4.6",
+    "images": [
+      {
+        "image": "nike-airmax.jpg"
+      }
+    ],
+    "category": "Footwear",
+    "seller": "Nike India",
+    "stock": "75",
+    "numOfReviews": "420",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "name": "HP Pavilion 15 Laptop",
+    "price": "62999",
+    "description": "Intel Core i5 13th Gen, 16GB RAM, 512GB SSD, Windows 11.",
+    "ratings": "4.7",
+    "images": [
+      {
+        "image": "hp-pavilion15.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "HP Store",
+    "stock": "20",
+    "numOfReviews": "310",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "name": "Sony WH-1000XM5 Headphones",
+    "price": "29999",
+    "description": "Industry-leading noise cancellation wireless headphones.",
+    "ratings": "4.8",
+    "images": [
+      {
+        "image": "sony-wh1000xm5.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Sony India",
+    "stock": "40",
+    "numOfReviews": "890",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "name": "Apple Watch Series 9",
+    "price": "41999",
+    "description": "Advanced health tracking and fitness smartwatch.",
+    "ratings": "4.9",
+    "images": [
+      {
+        "image": "apple-watch9.jpg"
+      }
+    ],
+    "category": "Wearables",
+    "seller": "Apple Store",
+    "stock": "25",
+    "numOfReviews": "760",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "name": "Dell Inspiron 15 Laptop",
+    "price": "58999",
+    "description": "Intel Core i7, 16GB RAM, 512GB SSD, Windows 11.",
+    "ratings": "4.6",
+    "images": [
+      {
+        "image": "dell-inspiron15.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Dell India",
+    "stock": "18",
+    "numOfReviews": "520",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "name": "Canon EOS 1500D DSLR Camera",
+    "price": "45999",
+    "description": "24.1MP DSLR camera with 18-55mm lens.",
+    "ratings": "4.7",
+    "images": [
+      {
+        "image": "canon1500d.jpg"
+      }
+    ],
+    "category": "Camera",
+    "seller": "Canon India",
+    "stock": "12",
+    "numOfReviews": "430",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "name": "JBL Flip 6 Bluetooth Speaker",
+    "price": "10999",
+    "description": "Portable waterproof Bluetooth speaker with powerful bass.",
+    "ratings": "4.7",
+    "images": [
+      {
+        "image": "jbl-flip6.jpg"
+      }
+    ],
+    "category": "Speakers",
+    "seller": "JBL Official",
+    "stock": "60",
+    "numOfReviews": "980",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+  "name": "Apple MacBook Air M3",
+  "price": "114999",
+  "description": "Apple MacBook Air M3 with 13.6-inch Liquid Retina Display, 16GB RAM and 512GB SSD.",
+  "ratings": "4.9",
+  "images": [
+    {
+      "image": "macbook.jpg"
+    }
+  ],
+  "category": "Laptops",
+  "seller": "Apple Store",
+  "stock": "10",
+  "numOfReviews": "1250",
+  "createdAt": "2026-07-12T00:00:00.000Z"
+},
+{
+  "name": "Dell Inspiron 14",
+  "price": "58999",
+  "description": "Dell Inspiron 14 laptop with Intel Core i5, 16GB RAM and 512GB SSD.",
+  "ratings": "4.6",
+  "images": [
+    {
+      "image": "dell14.jpg"
+    }
+  ],
+  "category": "Laptops",
+  "seller": "Dell Store",
+  "stock": "18",
+  "numOfReviews": "730",
+  "createdAt": "2026-07-12T00:00:00.000Z"
+},
+{
+  "name": "Sony WH-1000XM5",
+  "price": "29999",
+  "description": "Premium wireless noise cancelling headphones with crystal clear audio.",
+  "ratings": "4.8",
+  "images": [
+    {
+      "image": "sonyxm5.jpg"
+    }
+  ],
+  "category": "Accessories",
+  "seller": "Sony India",
+  "stock": "15",
+  "numOfReviews": "920",
+  "createdAt": "2026-07-12T00:00:00.000Z"
+},
+{
+  "name": "Canon EOS 1500D DSLR Camera",
+  "price": "42999",
+  "description": "24.1MP DSLR camera with Wi-Fi connectivity and Full HD recording.",
+  "ratings": "4.7",
+  "images": [
+    {
+      "image": "canon1500d.jpg"
+    }
+  ],
+  "category": "Camera",
+  "seller": "Canon Store",
+  "stock": "9",
+  "numOfReviews": "680",
+  "createdAt": "2026-07-12T00:00:00.000Z"
+},
+{
+  "name": "Apple iPad Air M3",
+  "price": "64999",
+  "description": "Apple iPad Air M3 with 11-inch Liquid Retina display and Apple Pencil support.",
+  "ratings": "4.9",
+  "images": [
+    {
+      "image": "ipadair.jpg"
+    }
+  ],
+  "category": "Tablets",
+  "seller": "Apple Store",
+  "stock": "12",
+  "numOfReviews": "890",
+  "createdAt": "2026-07-12T00:00:00.000Z"
+},
+{
+  "name": "Samsung Galaxy Watch 7",
+  "price": "25999",
+  "description": "AMOLED smartwatch with fitness tracking, GPS and long battery life.",
+  "ratings": "4.7",
+  "images": [
+    {
+      "image": "watch7.jpg"
+    }
+  ],
+  "category": "Wearables",
+  "seller": "Samsung Store",
+  "stock": "20",
+  "numOfReviews": "510",
+  "createdAt": "2026-07-12T00:00:00.000Z"
+},
+{
+  "name": "JBL Flip 7 Bluetooth Speaker",
+  "price": "8999",
+  "description": "Portable waterproof Bluetooth speaker with deep bass and 15-hour battery.",
+  "ratings": "4.6",
+  "images": [
+    {
+      "image": "jblflip7.jpg"
+    }
+  ],
+  "category": "Speakers",
+  "seller": "JBL Official",
+  "stock": "25",
+  "numOfReviews": "605",
+  "createdAt": "2026-07-12T00:00:00.000Z"
+},
+{
+  "name": "OnePlus Nord Buds 3 Pro",
+  "price": "4999",
+  "description": "True wireless earbuds with ANC, fast charging and immersive sound.",
+  "ratings": "4.5",
+  "images": [
+    {
+      "image": "nordbuds3.jpg"
+    }
+  ],
+  "category": "Accessories",
+  "seller": "OnePlus Store",
+  "stock": "30",
+  "numOfReviews": "420",
+  "createdAt": "2026-07-12T00:00:00.000Z"
+},
+{
+  "name": "Lenovo IdeaPad Slim 5",
+  "price": "61999",
+  "description": "Slim laptop with AMD Ryzen 7 processor, 16GB RAM and 512GB SSD.",
+  "ratings": "4.6",
+  "images": [
+    {
+      "image": "ideapad5.jpg"
+    }
+  ],
+  "category": "Laptops",
+  "seller": "Lenovo Store",
+  "stock": "11",
+  "numOfReviews": "560",
+  "createdAt": "2026-07-12T00:00:00.000Z"
+},
+{
+  "name": "ASUS ROG Strix G16",
+  "price": "109999",
+  "description": "Gaming laptop with Intel Core i7, RTX 4060 graphics and 16GB RAM.",
+  "ratings": "4.8",
+  "images": [
+    {
+      "image": "rogg16.jpg"
+    }
+  ],
+  "category": "Gaming",
+  "seller": "ASUS Store",
+  "stock": "7",
+  "numOfReviews": "350",
+  "createdAt": "2026-07-12T00:00:00.000Z"
+}
+]
